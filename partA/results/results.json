@@ -1,0 +1,386 @@
+{
+  "controls": {
+    "eng": {
+      "v0": {
+        "sentences": 10,
+        "tokens": 99,
+        "words": 79,
+        "codepoints": 448,
+        "trimmed": 0,
+        "nfc_changed": 0,
+        "unknown": 0,
+        "tokens_per_sentence": 9.9,
+        "tokens_per_word": 1.2652056277056278,
+        "tokens_per_codepoint": 0.2256359380861302
+      },
+      "whitespace_only": {
+        "sentences": 10,
+        "tokens": 99,
+        "words": 78,
+        "codepoints": 448,
+        "trimmed": 0,
+        "nfc_changed": 0,
+        "unknown": 0,
+        "tokens_per_sentence": 9.9,
+        "tokens_per_word": 1.2830627705627706,
+        "tokens_per_codepoint": 0.2256359380861302
+      },
+      "preserve_case_only": {
+        "sentences": 10,
+        "tokens": 96,
+        "words": 79,
+        "codepoints": 448,
+        "trimmed": 0,
+        "nfc_changed": 0,
+        "unknown": 0,
+        "tokens_per_sentence": 9.6,
+        "tokens_per_word": 1.2293290043290044,
+        "tokens_per_codepoint": 0.2195624371190122
+      },
+      "ratio_of_totals_only": {
+        "sentences": 10,
+        "tokens": 99,
+        "words": 79,
+        "codepoints": 448,
+        "trimmed": 0,
+        "nfc_changed": 0,
+        "unknown": 0,
+        "tokens_per_sentence": 9.9,
+        "tokens_per_word": 1.2531645569620253,
+        "tokens_per_codepoint": 0.22098214285714285
+      },
+      "corrected": {
+        "sentences": 10,
+        "tokens": 96,
+        "words": 78,
+        "codepoints": 448,
+        "trimmed": 0,
+        "nfc_changed": 0,
+        "unknown": 0,
+        "tokens_per_sentence": 9.6,
+        "tokens_per_word": 1.2307692307692308,
+        "tokens_per_codepoint": 0.21428571428571427
+      },
+      "seed_check": {
+        "seed_1": [
+          1.2652056277056276,
+          0.2256359380861302
+        ],
+        "seed_2": [
+          1.2652056277056276,
+          0.2256359380861302
+        ]
+      }
+    },
+    "hin": {
+      "v0": {
+        "sentences": 10,
+        "tokens": 459,
+        "words": 62,
+        "codepoints": 290,
+        "trimmed": 0,
+        "nfc_changed": 0,
+        "unknown": 0,
+        "tokens_per_sentence": 45.9,
+        "tokens_per_word": 7.448452380952381,
+        "tokens_per_codepoint": 1.579108219996378
+      },
+      "whitespace_only": {
+        "sentences": 10,
+        "tokens": 459,
+        "words": 61,
+        "codepoints": 290,
+        "trimmed": 0,
+        "nfc_changed": 0,
+        "unknown": 0,
+        "tokens_per_sentence": 45.9,
+        "tokens_per_word": 7.598452380952381,
+        "tokens_per_codepoint": 1.579108219996378
+      },
+      "preserve_case_only": {
+        "sentences": 10,
+        "tokens": 459,
+        "words": 62,
+        "codepoints": 290,
+        "trimmed": 0,
+        "nfc_changed": 0,
+        "unknown": 0,
+        "tokens_per_sentence": 45.9,
+        "tokens_per_word": 7.448452380952381,
+        "tokens_per_codepoint": 1.579108219996378
+      },
+      "ratio_of_totals_only": {
+        "sentences": 10,
+        "tokens": 459,
+        "words": 62,
+        "codepoints": 290,
+        "trimmed": 0,
+        "nfc_changed": 0,
+        "unknown": 0,
+        "tokens_per_sentence": 45.9,
+        "tokens_per_word": 7.403225806451613,
+        "tokens_per_codepoint": 1.5827586206896551
+      },
+      "corrected": {
+        "sentences": 10,
+        "tokens": 459,
+        "words": 61,
+        "codepoints": 290,
+        "trimmed": 0,
+        "nfc_changed": 0,
+        "unknown": 0,
+        "tokens_per_sentence": 45.9,
+        "tokens_per_word": 7.524590163934426,
+        "tokens_per_codepoint": 1.5827586206896551
+      },
+      "seed_check": {
+        "seed_1": [
+          7.44845238095238,
+          1.5791082199963777
+        ],
+        "seed_2": [
+          7.44845238095238,
+          1.5791082199963777
+        ]
+      }
+    },
+    "wrappers": [
+      {
+        "text": "नमस्ते",
+        "words": 1,
+        "plain": [
+          82714
+        ],
+        "wrapped": [
+          104,
+          82714,
+          105
+        ]
+      },
+      {
+        "text": "मैं कल इस किताब को पढ़ने के लिए पुस्तकालय जाऊँगा।",
+        "words": 10,
+        "plain": [
+          2503,
+          13556,
+          1228,
+          13215,
+          1125,
+          32220,
+          1110,
+          1198,
+          23389,
+          15002,
+          53325,
+          492
+        ],
+        "wrapped": [
+          104,
+          2503,
+          13556,
+          1228,
+          13215,
+          1125,
+          32220,
+          1110,
+          1198,
+          23389,
+          15002,
+          53325,
+          492,
+          105
+        ]
+      }
+    ]
+  },
+  "retained": 2009,
+  "dropped": [],
+  "aligned": {
+    "gpt2": {
+      "eng_Latn": {
+        "sentences": 2009,
+        "tokens": 52785,
+        "words": 42855,
+        "codepoints": 257160,
+        "trimmed": 0,
+        "nfc_changed": 0,
+        "unknown": 0,
+        "tokens_per_sentence": 26.27426580388253,
+        "tokens_per_word": 1.231711585579279,
+        "tokens_per_codepoint": 0.2052613159122725,
+        "premium": 1.0,
+        "paired_median": 1.0,
+        "paired_p90": 1.0
+      },
+      "hin_Deva": {
+        "sentences": 2009,
+        "tokens": 392516,
+        "words": 50250,
+        "codepoints": 256675,
+        "trimmed": 34,
+        "nfc_changed": 183,
+        "unknown": 0,
+        "tokens_per_sentence": 195.37879542060728,
+        "tokens_per_word": 7.81126368159204,
+        "tokens_per_codepoint": 1.5292334664458946,
+        "premium": 7.4361276877900915,
+        "paired_median": 7.4,
+        "paired_p90": 9.444444444444445
+      },
+      "kan_Knda": {
+        "sentences": 2009,
+        "tokens": 717138,
+        "words": 31530,
+        "codepoints": 269776,
+        "trimmed": 226,
+        "nfc_changed": 17,
+        "unknown": 0,
+        "tokens_per_sentence": 356.9626679940269,
+        "tokens_per_word": 22.744624167459563,
+        "tokens_per_codepoint": 2.6582720479212383,
+        "premium": 13.586018755328219,
+        "paired_median": 13.571428571428571,
+        "paired_p90": 17.27777777777778
+      },
+      "tam_Taml": {
+        "sentences": 2009,
+        "tokens": 817334,
+        "words": 32909,
+        "codepoints": 300257,
+        "trimmed": 0,
+        "nfc_changed": 4,
+        "unknown": 0,
+        "tokens_per_sentence": 406.8362369337979,
+        "tokens_per_word": 24.83618463034428,
+        "tokens_per_codepoint": 2.722114721721725,
+        "premium": 15.484209529222317,
+        "paired_median": 15.55,
+        "paired_p90": 19.545454545454547
+      }
+    },
+    "muril": {
+      "eng_Latn": {
+        "sentences": 2009,
+        "tokens": 53946,
+        "words": 42855,
+        "codepoints": 257160,
+        "trimmed": 0,
+        "nfc_changed": 0,
+        "unknown": 7,
+        "tokens_per_sentence": 26.852165256346442,
+        "tokens_per_word": 1.2588029401470073,
+        "tokens_per_codepoint": 0.20977601493233786,
+        "premium": 1.0,
+        "paired_median": 1.0,
+        "paired_p90": 1.0
+      },
+      "hin_Deva": {
+        "sentences": 2009,
+        "tokens": 62573,
+        "words": 50250,
+        "codepoints": 256675,
+        "trimmed": 34,
+        "nfc_changed": 183,
+        "unknown": 3,
+        "tokens_per_sentence": 31.146341463414632,
+        "tokens_per_word": 1.245233830845771,
+        "tokens_per_codepoint": 0.24378299405863446,
+        "premium": 1.159919178437697,
+        "paired_median": 1.15,
+        "paired_p90": 1.411764705882353
+      },
+      "kan_Knda": {
+        "sentences": 2009,
+        "tokens": 57326,
+        "words": 31530,
+        "codepoints": 269776,
+        "trimmed": 226,
+        "nfc_changed": 17,
+        "unknown": 3,
+        "tokens_per_sentence": 28.534594325535092,
+        "tokens_per_word": 1.8181414525848398,
+        "tokens_per_codepoint": 0.2124948105094597,
+        "premium": 1.062655247840433,
+        "paired_median": 1.05,
+        "paired_p90": 1.3333333333333333
+      },
+      "tam_Taml": {
+        "sentences": 2009,
+        "tokens": 56995,
+        "words": 32909,
+        "codepoints": 300257,
+        "trimmed": 0,
+        "nfc_changed": 4,
+        "unknown": 2,
+        "tokens_per_sentence": 28.36983573917372,
+        "tokens_per_word": 1.731897049439363,
+        "tokens_per_codepoint": 0.1898207202496528,
+        "premium": 1.0565194824454083,
+        "paired_median": 1.05,
+        "paired_p90": 1.3181818181818181
+      }
+    },
+    "sarvam": {
+      "eng_Latn": {
+        "sentences": 2009,
+        "tokens": 61337,
+        "words": 42855,
+        "codepoints": 257160,
+        "trimmed": 0,
+        "nfc_changed": 0,
+        "unknown": 0,
+        "tokens_per_sentence": 30.531110004977602,
+        "tokens_per_word": 1.4312682300781705,
+        "tokens_per_codepoint": 0.2385168766526676,
+        "premium": 1.0,
+        "paired_median": 1.0,
+        "paired_p90": 1.0
+      },
+      "hin_Deva": {
+        "sentences": 2009,
+        "tokens": 69760,
+        "words": 50250,
+        "codepoints": 256675,
+        "trimmed": 34,
+        "nfc_changed": 183,
+        "unknown": 0,
+        "tokens_per_sentence": 34.72374315579891,
+        "tokens_per_word": 1.3882587064676617,
+        "tokens_per_codepoint": 0.2717833836563748,
+        "premium": 1.1373233121932929,
+        "paired_median": 1.135135135135135,
+        "paired_p90": 1.4
+      },
+      "kan_Knda": {
+        "sentences": 2009,
+        "tokens": 75378,
+        "words": 31530,
+        "codepoints": 269776,
+        "trimmed": 226,
+        "nfc_changed": 17,
+        "unknown": 0,
+        "tokens_per_sentence": 37.52015928322548,
+        "tokens_per_word": 2.390675547098002,
+        "tokens_per_codepoint": 0.27940958424767215,
+        "premium": 1.2289156626506024,
+        "paired_median": 1.2142857142857142,
+        "paired_p90": 1.5517241379310345
+      },
+      "tam_Taml": {
+        "sentences": 2009,
+        "tokens": 70925,
+        "words": 32909,
+        "codepoints": 300257,
+        "trimmed": 0,
+        "nfc_changed": 4,
+        "unknown": 0,
+        "tokens_per_sentence": 35.30363364858138,
+        "tokens_per_word": 2.1551855115621867,
+        "tokens_per_codepoint": 0.2362143097413216,
+        "premium": 1.1563167419339062,
+        "paired_median": 1.1428571428571428,
+        "paired_p90": 1.4285714285714286
+      }
+    }
+  }
+}
