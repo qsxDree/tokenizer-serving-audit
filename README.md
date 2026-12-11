@@ -1,22 +1,17 @@
-# Tokenizer and serving audit
+# Tokenizer and Serving Audit
 
-Start with the [assignment](AI_Intern_Assignment_2026.md), [notebook](NOTEBOOK.md), and [AI usage](AI_USAGE.md). The submission consists of the [corpus notes](partA/CORPUS.md), [tokenizer findings](partA/findings.md), [routing memo](partA/memo.md), [serving answers](partB/answers.md) and [product memo](partC/memo.md).
+This submission audits a report that used tokenizer and throughput measurements to recommend how to route requests in Indian languages and size GPU capacity. It also proposes a way to make the assistant's replies sound more conversational.
 
-## Reproduce
+## Part A — Tokenizer audit
 
-Use Python 3.14 on the verified environment. Part B can run independently with Python 3 and standard library only. Initial setup downloads FLORES-200 and tokenizer files. The first GPT-2 run downloads its vocabulary data. The tokenizer comparison runs on CPU.
+The audit reproduces the original GPT-2 results, isolates the effects of word splitting and other measurement choices, and compares three tokenizers on 2,009 aligned English, Hindi, Kannada, and Tamil sentence groups. On that corpus, the Hindi-to-English input token ratio is **7.44× with GPT-2** and **1.14× with Sarvam-1**. The routing memo uses these ratios to estimate input token volume and calls for separate measurements of quality, latency, and cost. [Tokenizer findings](partA/findings.md) · [Routing memo](partA/memo.md)
 
-```sh
-python3.14 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-mkdir -p .audit-inputs
-curl -fL https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz \
-  -o .audit-inputs/flores200_dataset.tar.gz
-.venv/bin/python partA/fetch_tokenizers.py .audit-inputs/tokenizers
-PYTHON=.venv/bin/python sh run_all.sh \
-  .audit-inputs/flores200_dataset.tar.gz .audit-inputs/tokenizers
-```
+## Part B — Serving capacity
 
-The runner prints the tokenizer headline table and writes the unchanged baseline, complete machine-readable tokenizer results, aligned TSV with source metadata, and serving outputs under `partA/results/`. Pass a third path to write elsewhere. A comparison snapshot of `results.json` is included. The input data stays in `.audit-inputs`. On Nix, if a pip wheel cannot find `libstdc++.so.6`, expose the local GCC runtime library on `LD_LIBRARY_PATH`.
+The model specification gives an estimated FP16 KV-cache capacity of **25 concurrent 4,096-token sequences**. The benchmark's throughput counter includes prompt and output tokens. For the long-context runs, output goodput falls from **200.92 tokens/s at batch 24** to **162.31 tokens/s at batch 48** as cache pressure and preemptions rise. The analysis proposes an FP8 experiment to measure whether greater cache capacity improves goodput. [Serving analysis](partB/answers.md)
 
-Use the [live defense checklist](DEFENSE.md) to rehearse the reruns and counterfactuals. For defense, rerun `fertility.py` against a new `--corpus lang=path`. Re-run `python3 partB/reconcile.py --kv-bytes 1 --batch 32` for an FP8 capacity counterfactual. The implementation pins the FLORES-200 archive rather than the gated FLORES+ release listed in the plan. The deployment test and native review in the memos are proposed experiments.
+## Part C — Conversational replies
+
+The decision memo recommends a blind prompting pilot for Hindi and Kannada. It compares prompting, supervised fine-tuning, and a separate rewriter under the assignment's compute and reviewer limits. It defines numeric thresholds for casualness and meaning preservation, with additional review for borderline results. [Decision memo](partC/memo.md)
+
+The [lab notebook](NOTEBOOK.md) records the experiments and revisions. The [AI usage summary](AI_USAGE.md) records where AI helped and where its suggestions required correction.
